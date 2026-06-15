@@ -1,0 +1,13 @@
+repo: 
+
+explicaciones de cosas que tuve errores:
+
+detail_page.dart : Para arreglar los errores que tuve en este archivo tuve que añadir las variables que faltaban.
+
+list_page.dart : Pese a que puedo entender el codigo no consigo recordar como hacer que _items funcione, si no me equivoco, que puede que si,
+esto deberia ser un array de modo que se puedan usar funciones de lista en el la lista, por ello el isEmpty y el lenght, lo hubiera hecho asi
+y quizas el archivo no tendria error
+
+routes.dart: en mis ejercicios de practica las rutas no las he hecho de esa manera , almenos no he visto o usado index args o 
+text args, es por eso que estoy liado con los errores que me aparecen en estas lineas de codigo, pero entiendo como estos se tendrian que
+conectar en main.dart con el codigo de initialRoute y routes
